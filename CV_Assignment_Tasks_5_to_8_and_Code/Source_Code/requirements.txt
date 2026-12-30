@@ -1,0 +1,7 @@
+opencv-contrib-python==5.0.0.93
+numpy
+matplotlib
+scipy
+scikit-image
+scikit-learn
+pytesseract
