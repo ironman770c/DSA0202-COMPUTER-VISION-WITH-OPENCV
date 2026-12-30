@@ -20,7 +20,7 @@
 | Subject | Computer Vision with OpenCV |
 | Semester | HS1 – December to March 2027 |
 | Slot | A |
-| Faculty | A S Anakathand |
+| Faculty | A S Anakath|
 
 ---
 
